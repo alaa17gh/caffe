@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caffe Levant — كافيه ليفانت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/>
+          <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/>
+          <line x1="9" y1="2" x2="9" y2="5"/><line x1="13" y1="2" x2="13" y2="5"/>
+        </svg>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">
+          <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 0 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/>
+            <line x1="9" y1="2" x2="9" y2="5"/><line x1="13" y1="2" x2="13" y2="5"/>
+          </svg>
+        </span>
+        <span class="logo-en">Caffe Levant</span>
+        <span class="logo-ar">كافيه ليفانت</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about"   data-i18n="nav_about">About</a></li>
+        <li><a href="#menu"    data-i18n="nav_menu">Menu</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" aria-label="Toggle language">
+          <span class="lang-label">عربي</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about"   data-i18n="nav_about">About</a>
+      <a href="#menu"    data-i18n="nav_menu">Menu</a>
+      <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline" data-i18n="hero_tagline">Est. 2019 · Baghdad</p>
+      <h1 class="hero-title">
+        <span class="hero-title-en">Where Every<br/><em>Sip</em> Tells a Story</span>
+        <span class="hero-title-ar">حيث كلّ<br/><em>رشفة</em> تحكي قصة</span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero_sub">Specialty coffee, artisan pastries &amp; warm gatherings</p>
+      <div class="hero-ctas">
+        <a href="#menu"  class="btn btn-primary" data-i18n="hero_cta_menu">Explore Menu</a>
+        <a href="#about" class="btn btn-ghost"   data-i18n="hero_cta_story">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span data-i18n="hero_scroll">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-num" data-target="6">0</span><sup>+</sup>
+        <p data-i18n="stat_years">Years of Service</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="120">0</span><sup>+</sup>
+        <p data-i18n="stat_items">Menu Items</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="15">0</span><sup>+</sup>
+        <p data-i18n="stat_origins">Coffee Origins</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="50000">0</span><sup>+</sup>
+        <p data-i18n="stat_guests">Happy Guests</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-images">
+        <div class="about-img-main reveal-left">
+          <div class="img-placeholder img-coffee-main"></div>
+        </div>
+        <div class="about-img-secondary reveal-left" style="--delay:.2s">
+          <div class="img-placeholder img-barista"></div>
+        </div>
+        <div class="about-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="17" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/>
+            <path d="M7 4h10l-1.68 8.39a2 2 0 0 1-1.9 1.61H10.6a2 2 0 0 1-1.9-1.61z"/>
+            <path d="M17 4h3a1 1 0 0 1 1 1v1a4 4 0 0 1-4 4"/>
+            <path d="M7 4H4a1 1 0 0 0-1 1v1a4 4 0 0 0 4 4"/>
+          </svg>
+          <strong data-i18n="about_badge">Best Café 2024</strong>
+        </div>
+      </div>
+
+      <div class="about-text reveal-right">
+        <span class="section-label" data-i18n="about_label">Our Story</span>
+        <h2 data-i18n="about_title">A Love Letter to <em>Coffee</em></h2>
+        <p data-i18n="about_body">Born in the heart of Baghdad, Caffe Levant was founded on a simple belief: that a great cup of coffee can transform an ordinary moment into something extraordinary. We source beans from the finest farms across Ethiopia, Colombia, and Yemen, roasting each batch in-house to unlock layers of flavour you never knew existed.</p>
+        <div class="about-features">
+          <div class="feature">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8C8 10 5.9 16.17 3.82 22h1.89C5.71 22 7.69 19.12 9.71 18c2.08-1.14 4.4-1.2 6.79-.5A11.94 11.94 0 0 0 21 7c-1.17.55-2.63 1-4 1z"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="about_feat1_title">Ethically Sourced</strong>
+              <span  data-i18n="about_feat1_sub">Farm-to-cup traceability</span>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="about_feat2_title">In-House Roasting</strong>
+              <span  data-i18n="about_feat2_sub">Fresh every morning</span>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="about_feat3_title">Expert Baristas</strong>
+              <span  data-i18n="about_feat3_sub">SCA certified team</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary" data-i18n="about_cta">Visit Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="section-header reveal-up">
+      <span class="section-label" data-i18n="menu_label">What We Serve</span>
+      <h2 data-i18n="menu_title">Our <em>Menu</em></h2>
+    </div>
+
+    <div class="menu-tabs reveal-up">
+      <button class="tab-btn active" data-tab="coffee" data-i18n="tab_coffee">Coffee</button>
+      <button class="tab-btn"        data-tab="cold"   data-i18n="tab_cold">Cold Drinks</button>
+      <button class="tab-btn"        data-tab="food"   data-i18n="tab_food">Food</button>
+      <button class="tab-btn"        data-tab="sweets" data-i18n="tab_sweets">Sweets</button>
+    </div>
+
+    <!-- Coffee -->
+    <div class="menu-panel active" id="tab-coffee">
+      <div class="menu-grid">
+        <div class="menu-card reveal-up" style="--delay:0s">
+          <div class="menu-img menu-img-espresso"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_espresso_name">Signature Espresso</h3>
+              <span class="menu-price">$4</span>
+            </div>
+            <p data-i18n="item_espresso_desc">Double shot, rich crema, notes of dark chocolate &amp; hazelnut</p>
+            <span class="menu-tag" data-i18n="item_espresso_tag">Bestseller</span>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.08s">
+          <div class="menu-img menu-img-latte"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_latte_name">Rose Latte</h3>
+              <span class="menu-price">$6</span>
+            </div>
+            <p data-i18n="item_latte_desc">Silky steamed milk, rose water, cardamom, oat milk available</p>
+            <span class="menu-tag new" data-i18n="item_latte_tag">New</span>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.16s">
+          <div class="menu-img menu-img-pour"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_pour_name">Pour Over V60</h3>
+              <span class="menu-price">$7</span>
+            </div>
+            <p data-i18n="item_pour_desc">Single origin, guest roast changes weekly, brewed to order</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.24s">
+          <div class="menu-img menu-img-turkish"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_turkish_name">Turkish Coffee</h3>
+              <span class="menu-price">$5</span>
+            </div>
+            <p data-i18n="item_turkish_desc">Traditional copper pot, cardamom-spiced, served with lokum</p>
+            <span class="menu-tag" data-i18n="item_turkish_tag">Signature</span>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.32s">
+          <div class="menu-img menu-img-flat"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_flat_name">Flat White</h3>
+              <span class="menu-price">$5.5</span>
+            </div>
+            <p data-i18n="item_flat_desc">Ristretto base, velvety micro-foam, perfect ratio every time</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.4s">
+          <div class="menu-img menu-img-cortado"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_cortado_name">Levant Cortado</h3>
+              <span class="menu-price">$5</span>
+            </div>
+            <p data-i18n="item_cortado_desc">Equal parts espresso &amp; warm milk, hint of orange blossom</p>
+            <span class="menu-tag" data-i18n="item_cortado_tag">Chef's Pick</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cold Drinks -->
+    <div class="menu-panel" id="tab-cold">
+      <div class="menu-grid">
+        <div class="menu-card reveal-up" style="--delay:0s">
+          <div class="menu-img menu-img-cold-brew"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_coldbrew_name">Cold Brew</h3>
+              <span class="menu-price">$6</span>
+            </div>
+            <p data-i18n="item_coldbrew_desc">18-hour steep, smooth, low-acid, served over granite ice</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.08s">
+          <div class="menu-img menu-img-matcha"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_matcha_name">Iced Matcha Latte</h3>
+              <span class="menu-price">$6.5</span>
+            </div>
+            <p data-i18n="item_matcha_desc">Ceremonial grade matcha, oat milk, hint of vanilla syrup</p>
+            <span class="menu-tag new" data-i18n="item_matcha_tag">Popular</span>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.16s">
+          <div class="menu-img menu-img-lemonade"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_lemonade_name">Mint Lemonade</h3>
+              <span class="menu-price">$5</span>
+            </div>
+            <p data-i18n="item_lemonade_desc">Fresh squeezed lemons, garden mint, cane sugar, sparkling</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Food -->
+    <div class="menu-panel" id="tab-food">
+      <div class="menu-grid">
+        <div class="menu-card reveal-up" style="--delay:0s">
+          <div class="menu-img menu-img-avocado"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_avo_name">Avo Toast</h3>
+              <span class="menu-price">$9</span>
+            </div>
+            <p data-i18n="item_avo_desc">Sourdough, smashed avo, poached egg, za'atar oil, chili flakes</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.08s">
+          <div class="menu-img menu-img-eggs"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_shakshuka_name">Levant Shakshuka</h3>
+              <span class="menu-price">$12</span>
+            </div>
+            <p data-i18n="item_shakshuka_desc">Spiced tomato sauce, eggs, labneh, warm pita bread</p>
+            <span class="menu-tag" data-i18n="item_shakshuka_tag">Brunch Fav</span>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.16s">
+          <div class="menu-img menu-img-sandwich"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_panini_name">Halloumi Panini</h3>
+              <span class="menu-price">$10</span>
+            </div>
+            <p data-i18n="item_panini_desc">Grilled halloumi, sun-dried tomato, pesto, rocket, ciabatta</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sweets -->
+    <div class="menu-panel" id="tab-sweets">
+      <div class="menu-grid">
+        <div class="menu-card reveal-up" style="--delay:0s">
+          <div class="menu-img menu-img-knafeh"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_knafeh_name">Knafeh Cheesecake</h3>
+              <span class="menu-price">$8</span>
+            </div>
+            <p data-i18n="item_knafeh_desc">Fusion dessert, crispy kataifi, cream cheese, orange blossom syrup</p>
+            <span class="menu-tag" data-i18n="item_knafeh_tag">Iconic</span>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.08s">
+          <div class="menu-img menu-img-croissant"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_croissant_name">Pistachio Croissant</h3>
+              <span class="menu-price">$5.5</span>
+            </div>
+            <p data-i18n="item_croissant_desc">Laminated dough, pistachio cream, crushed pistachios, baked fresh daily</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up" style="--delay:.16s">
+          <div class="menu-img menu-img-tiramisu"></div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3 data-i18n="item_tiramisu_name">Espresso Tiramisu</h3>
+              <span class="menu-price">$7</span>
+            </div>
+            <p data-i18n="item_tiramisu_desc">House espresso soaked ladyfingers, mascarpone, fine cocoa</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="exp-content reveal-up">
+      <span class="section-label" data-i18n="exp_label">The Experience</span>
+      <h2 data-i18n="exp_title">More than a <em>Coffee Shop</em></h2>
+      <p data-i18n="exp_body">From live acoustic sessions on weekends to curated coffee workshops, Caffe Levant is a living space where culture, conversation and craft come together.</p>
+    </div>
+    <div class="exp-cards">
+      <div class="exp-card reveal-up" style="--delay:0s">
+        <div class="exp-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+          </svg>
+        </div>
+        <h3 data-i18n="exp_music_title">Live Music</h3>
+        <p data-i18n="exp_music_sub">Every Friday &amp; Saturday evening</p>
+      </div>
+      <div class="exp-card reveal-up" style="--delay:.1s">
+        <div class="exp-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 0 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/>
+            <line x1="9" y1="2" x2="9" y2="5"/><line x1="13" y1="2" x2="13" y2="5"/>
+          </svg>
+        </div>
+        <h3 data-i18n="exp_brew_title">Brew Workshops</h3>
+        <p data-i18n="exp_brew_sub">Monthly hands-on sessions</p>
+      </div>
+      <div class="exp-card reveal-up" style="--delay:.2s">
+        <div class="exp-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+        </div>
+        <h3 data-i18n="exp_book_title">Book Corner</h3>
+        <p data-i18n="exp_book_sub">Browse, borrow or swap</p>
+      </div>
+      <div class="exp-card reveal-up" style="--delay:.3s">
+        <div class="exp-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <circle cx="8.5" cy="8.5" r="1.5"/>
+            <polyline points="21 15 16 10 5 21"/>
+          </svg>
+        </div>
+        <h3 data-i18n="exp_art_title">Art Exhibitions</h3>
+        <p data-i18n="exp_art_sub">Rotating local artist showcases</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="section-header reveal-up">
+      <span class="section-label" data-i18n="gallery_label">Gallery</span>
+      <h2 data-i18n="gallery_title">Inside <em>Caffe Levant</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-1 reveal-up" style="--delay:0s">  <div class="gi-overlay"><span data-i18n="gi_1">Our Space</span></div></div>
+      <div class="gallery-item gi-2 reveal-up" style="--delay:.06s"><div class="gi-overlay"><span data-i18n="gi_2">Latte Art</span></div></div>
+      <div class="gallery-item gi-3 reveal-up" style="--delay:.12s"><div class="gi-overlay"><span data-i18n="gi_3">Roasting</span></div></div>
+      <div class="gallery-item gi-4 reveal-up" style="--delay:.18s"><div class="gi-overlay"><span data-i18n="gi_4">Pastries</span></div></div>
+      <div class="gallery-item gi-5 reveal-up" style="--delay:.24s"><div class="gi-overlay"><span data-i18n="gi_5">The Team</span></div></div>
+      <div class="gallery-item gi-6 reveal-up" style="--delay:.30s"><div class="gi-overlay"><span data-i18n="gi_6">Evenings</span></div></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-header reveal-up">
+      <span class="section-label" data-i18n="testi_label">Guest Reviews</span>
+      <h2 data-i18n="testi_title">What People <em>Say</em></h2>
+    </div>
+    <div class="testimonials-slider reveal-up">
+      <div class="testimonials-track" id="testi-track">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-i18n="testi_1_text">The rose latte is something else. I've been to cafés in Paris, Tokyo and Berlin — Caffe Levant holds its own against every single one of them.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">S</div>
+            <div><strong>Sara K.</strong><span data-i18n="testi_1_role">Food Blogger</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-i18n="testi_2_text">The knafeh cheesecake is a stroke of genius. I order it every single visit and it never disappoints. The ambience is equally stunning.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">R</div>
+            <div><strong>Rami A.</strong><span data-i18n="testi_2_role">Architect</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-i18n="testi_3_text">I bring all my clients here for morning meetings. The coffee is world-class and the vibe is sophisticated without being pretentious.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">L</div>
+            <div><strong>Lina M.</strong><span data-i18n="testi_3_role">Business Consultant</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text" data-i18n="testi_4_text">The Friday evening acoustic sets are magical. Great music, great coffee, great company. It's become my weekly ritual.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">K</div>
+            <div><strong>Karim T.</strong><span data-i18n="testi_4_role">Musician</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-btn" id="testi-prev" aria-label="Previous">&#8249;</button>
+        <div class="testi-dots" id="testi-dots"></div>
+        <button class="testi-btn" id="testi-next" aria-label="Next">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <span class="section-label" data-i18n="contact_label">Find Us</span>
+        <h2 data-i18n="contact_title">Come Visit <em>Us</em></h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="contact_addr_label">Address</strong>
+              <p data-i18n="contact_addr_val">12 Al-Rasheed Street, Baghdad, Iraq</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="contact_hours_label">Hours</strong>
+              <p data-i18n="contact_hours_val">Sat – Fri: 7:00 AM – 11:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="contact_phone_label">Phone</strong>
+              <p>+964 7 800 123 456</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="contact_email_label">Email</strong>
+              <p>hello@caffelevant.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok" class="social-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.94a8.16 8.16 0 0 0 4.77 1.52V7.01a4.85 4.85 0 0 1-1-.32z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal-right">
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3 data-i18n="form_title">Get in Touch</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-name"  data-i18n="form_name_label">Name</label>
+              <input type="text"  id="f-name"  required />
+              <span class="form-error" data-i18n="form_err_name">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="f-email" data-i18n="form_email_label">Email</label>
+              <input type="email" id="f-email" required />
+              <span class="form-error" data-i18n="form_err_email">Please enter a valid email</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="f-subject" data-i18n="form_subject_label">Subject</label>
+            <input type="text" id="f-subject" />
+          </div>
+          <div class="form-group">
+            <label for="f-message" data-i18n="form_message_label">Message</label>
+            <textarea id="f-message" rows="5" required></textarea>
+            <span class="form-error" data-i18n="form_err_message">Please enter a message</span>
+          </div>
+          <div class="form-footer">
+            <div class="form-success hidden">
+              <p data-i18n="form_success">Message sent — we'll be in touch soon.</p>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <span data-i18n="form_submit">Send</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-icon">
+            <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 8h1a4 4 0 0 1 0 8h-1"/>
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/>
+              <line x1="9" y1="2" x2="9" y2="5"/><line x1="13" y1="2" x2="13" y2="5"/>
+            </svg>
+          </span>
+          <span class="logo-en">Caffe Levant</span>
+          <span class="logo-ar">كافيه ليفانت</span>
+        </a>
+        <p data-i18n="footer_brand">Specialty coffee &amp; artisan café in the heart of Baghdad.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer_links_title">Quick Links</h4>
+        <a href="#about"   data-i18n="nav_about">About</a>
+        <a href="#menu"    data-i18n="nav_menu">Menu</a>
+        <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+      <div class="footer-hours">
+        <h4 data-i18n="footer_hours_title">Opening Hours</h4>
+        <p data-i18n="footer_hours_val">Sat – Fri · 7AM – 11PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copyright">© 2026 Caffe Levant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="back-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
