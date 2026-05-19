@@ -737,6 +737,7 @@ body.ar #back-top { right: auto; left: 2rem; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .menu-grid  { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+  .gallery-item { min-height: 200px; }
   .gi-1         { grid-column: 1/-1; grid-row: auto; }
   .testi-card   { padding: 2rem 1.5rem; }
   .form-row     { grid-template-columns: 1fr; }
@@ -748,6 +749,7 @@ body.ar #back-top { right: auto; left: 2rem; }
   .exp-cards  { grid-template-columns: 1fr; }
   .hero-ctas  { flex-direction: column; align-items: center; }
   .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item { min-height: 220px; }
   .about-img-secondary { display: none; }
 }
 
