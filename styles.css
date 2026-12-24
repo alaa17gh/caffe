@@ -763,3 +763,7 @@ body.ar #back-top            { right: auto; left: 2rem; }
 body.ar .about-img-secondary { right: auto; left: -2rem; }
 body.ar .about-badge         { left: auto; right: -1rem; }
 
+/* Credit line */
+.site-credit { margin: 0 auto; padding: 1.1rem 1rem; text-align: center; font-size: .78rem; line-height: 1.7; padding-bottom: 0; }
+/* Keep the credit clear of the back-to-top button */
+@media (max-width: 640px) { .site-credit { padding-inline: 3.5rem; } }
